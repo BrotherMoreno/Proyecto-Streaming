@@ -1,10 +1,10 @@
-# 🎬 Proyecto-Streaming
+# Proyecto-Streaming
 
 Sistema de recomendación de contenido streaming.
 
 ---
 
-# ⚠️ IMPORTANTE ANTES DE EJECUTAR
+# IMPORTANTE ANTES DE EJECUTAR
 
 Para que el proyecto funcione correctamente, es **obligatorio descargar 2 carpetas esenciales**.
 
@@ -12,7 +12,7 @@ Si no descargas estos archivos, el programa **no funcionará**.
 
 ---
 
-# 📥 Descargas necesarias
+# Descargas necesarias
 
 ## 1. Descargar la carpeta de datos (`data`)
 
@@ -41,4 +41,6 @@ Proyecto-Streaming/
 │── data/
 │── venv/
 │── main.py
+.....
+...
 │── README.md

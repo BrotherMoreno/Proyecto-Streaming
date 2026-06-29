@@ -27,7 +27,9 @@ https://drive.google.com/drive/folders/1W1p6eLs8TzSY58dLglfMZnkXj_jPj6RG?usp=sha
 
 Contiene dependencias y configuración necesaria para ejecutar el proyecto.
 
+```bash
 python -m venv venv
+```
 
 ---
 

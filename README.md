@@ -23,12 +23,11 @@ https://drive.google.com/drive/folders/1W1p6eLs8TzSY58dLglfMZnkXj_jPj6RG?usp=sha
 
 ---
 
-## 2. Descargar la carpeta del entorno virtual (`venv`)
+## 2. Crea un entorno virtual (`venv`)
 
 Contiene dependencias y configuración necesaria para ejecutar el proyecto.
 
-🔗 **Descargar aquí:**  
-https://drive.google.com/drive/folders/11tLq379L-GRZERoC0jvQcUAfSBeuKtfm?usp=sharing
+python -m venv venv
 
 ---
 
